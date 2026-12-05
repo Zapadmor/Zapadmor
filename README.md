@@ -1,44 +1,59 @@
 # Zapadmor
 
-Étudiant ingénieur en alternance. Je m'intéresse aux systèmes où la fiabilité
-prime : perception par capteurs, chaînes logicielles reproductibles et testées.
+Work-study engineering student. I'm interested in systems where reliability
+comes first: sensor-based perception, reproducible and tested software pipelines.
 
-## Domaines
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img alt="zapadmor@lab: engineering student, work-study; sensor perception, GNSS positioning, data pipelines; Python, NumPy, SQL, Docker, GitHub Actions; automated tests, CI, pinned dependencies, reproducible builds." src="assets/terminal-light.svg" width="100%">
+</picture>
 
-- Perception : modèle de caméra, segmentation sémantique, détection d'objets, nuages de points Lidar
-- Positionnement : GNSS (pseudodistances, moindres carrés)
-- Données : Python, SQL, pipelines d'ingestion
-- Ingénierie : tests automatisés, intégration continue, conteneurs
+## Areas
 
-## Projet public
+- Perception: camera model, semantic segmentation, object detection, Lidar point clouds
+- Positioning: GNSS (pseudoranges, least squares)
+- Data: Python, SQL, ingestion pipelines
+- Engineering: automated tests, continuous integration, containers
+
+## Public project
 
 ### [DynaStasis](https://github.com/Zapadmor/DynaStasis)
 
-Tableau de bord hebdomadaire personnel, local et sans compte. Il agrège des
-sources de données facultatives (sport, temps d'écran, finances) dans une base
-SQLite et en tire un score configurable.
+Personal weekly dashboard, local and account-free. It aggregates optional data
+sources (sport, screen time, finances) into a SQLite database and derives a
+configurable score from them.
 
-Ce que le dépôt permet de vérifier :
+What the repository lets you verify:
 
-- Isolation des pannes : chaque source est synchronisée dans son propre processus,
-  avec un délai maximal ; l'échec d'une source est consigné et n'arrête pas les autres.
-- Traçabilité : journaux JSON, statut par source dans l'interface, migrations de
-  base numérotées.
-- Qualité : 223 tests, lint et format (ruff), détection de code mort (vulture),
-  dépendances verrouillées, le tout exécuté en CI.
-- Livraison : image Docker multi-étapes, utilisateur non-root, HEALTHCHECK, analyse
-  Trivy en CI ; démo reproductible en une commande, avec des données fictives.
+- Fault isolation: each source syncs in its own process, with a hard timeout;
+  a failing source is logged and does not stop the others.
+- Traceability: JSON logs, per-source status in the interface, numbered
+  database migrations.
+- Quality: 223 tests, lint and format (ruff), dead-code detection (vulture),
+  locked dependencies, all run in CI.
+- Delivery: multi-stage Docker image, non-root user, HEALTHCHECK, Trivy scan in
+  CI; reproducible one-command demo with fictitious data.
 
-Limites : outil personnel mono-utilisateur, non certifié ; seuil de couverture
-imposé en CI de 60 %.
+Limits: personal single-user tool, not certified; CI-enforced coverage
+threshold of 60 %.
 
-Pile : Python 3.12, Streamlit, SQLite, Docker, GitHub Actions.
+Stack: Python 3.12, Streamlit, SQLite, Docker, GitHub Actions.
 
-## Travaux non publiables
+## Recently pushed
 
-Une partie de mes travaux, industriels et académiques, est soumise à des
-obligations de confidentialité et n'est pas publiée ici.
+<!-- recent_pushes starts -->
+
+- [DynaStasis](https://github.com/Zapadmor/DynaStasis) · Tableau de bord hebdomadaire personnel, local et sans compte (Streamlit, SQLite, Docker). · 2026-12-05
+- [perception-numpy](https://github.com/Zapadmor/perception-numpy) · Briques de perception et de positionnement implémentées avec NumPy. · 2026-10-31
+
+<!-- recent_pushes ends -->
+
+## Non-public work
+
+Part of my work, industrial and academic, is subject to confidentiality
+obligations and is not published here.
 
 ## Contact
 
 zapadmor.research@proton.me
+loudiern.tharon@winnovemed.com

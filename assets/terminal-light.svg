@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="258" viewBox="0 0 840 258" role="img" aria-label="role: engineering student, work-study; focus: sensor perception · GNSS positioning · data pipelines; stack: Python · NumPy · SQL · Docker · GitHub Actions; practice: automated tests · CI · pinned deps · reproducible builds; public: DynaStasis · perception-numpy; contact: zapadmor.research@proton.me">
+<rect x="0.5" y="0.5" width="839" height="257" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14">
+<text x="28" y="46"><tspan fill="#4a6380">zapadmor@lab:~$</tspan><tspan fill="#1f2328"> whoami</tspan></text>
+<text x="28" y="72" fill="#57606a">role</text><text x="124" y="72" fill="#1f2328">engineering student, work-study</text>
+<text x="28" y="98" fill="#57606a">focus</text><text x="124" y="98" fill="#1f2328">sensor perception · GNSS positioning · data pipelines</text>
+<text x="28" y="124" fill="#57606a">stack</text><text x="124" y="124" fill="#1f2328">Python · NumPy · SQL · Docker · GitHub Actions</text>
+<text x="28" y="150" fill="#57606a">practice</text><text x="124" y="150" fill="#1f2328">automated tests · CI · pinned deps · reproducible builds</text>
+<text x="28" y="176" fill="#57606a">public</text><text x="124" y="176" fill="#1f2328">DynaStasis · perception-numpy</text>
+<text x="28" y="202" fill="#57606a">contact</text><text x="124" y="202" fill="#1f2328">zapadmor.research@proton.me</text>
+<text x="28" y="228"><tspan fill="#4a6380">zapadmor@lab:~$</tspan><tspan fill="#1f2328" dx="8.4">▋<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+</g>
+</svg>
