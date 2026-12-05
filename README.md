@@ -56,4 +56,5 @@ obligations and is not published here.
 ## Contact
 
 zapadmor.research@proton.me
+
 loudiern.tharon@winnovemed.com
