@@ -43,7 +43,7 @@ Stack: Python 3.12, Streamlit, SQLite, Docker, GitHub Actions.
 
 <!-- recent_pushes starts -->
 
-- [DynaStasis](https://github.com/Zapadmor/DynaStasis) · Tableau de bord hebdomadaire personnel, local et sans compte (Streamlit, SQLite, Docker). · 2026-12-07
+- [DynaStasis](https://github.com/Zapadmor/DynaStasis) · Tableau de bord hebdomadaire personnel, local et sans compte (Streamlit, SQLite, Docker). · 2026-12-10
 - [perception-numpy](https://github.com/Zapadmor/perception-numpy) · Briques de perception et de positionnement implémentées avec NumPy. · 2026-10-31
 
 <!-- recent_pushes ends -->
