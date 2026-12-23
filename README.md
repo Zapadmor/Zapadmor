@@ -43,7 +43,7 @@ Stack: Python 3.12, Streamlit, SQLite, Docker, GitHub Actions.
 
 <!-- recent_pushes starts -->
 
-- [DynaStasis](https://github.com/Zapadmor/DynaStasis) · Tableau de bord hebdomadaire personnel, local et sans compte (Streamlit, SQLite, Docker). · 2026-12-21
+- [DynaStasis](https://github.com/Zapadmor/DynaStasis) · Tableau de bord hebdomadaire personnel, local et sans compte (Streamlit, SQLite, Docker). · 2026-12-22
 - [gaze-detection-presentation](https://github.com/Zapadmor/gaze-detection-presentation) · Driver gaze from a low-cost RGB camera recalibrated against a Smart Eye eye tracker:… · 2026-12-17
 - [perception-numpy](https://github.com/Zapadmor/perception-numpy) · Briques de perception et de positionnement implémentées avec NumPy. · 2026-10-31
 
